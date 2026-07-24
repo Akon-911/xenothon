@@ -4,7 +4,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="w-full pt-6 pb-12 md:pb-12 mt-auto border-t border-white/10 bg-black/40 backdrop-blur-md">
+    <footer className="w-full py-6 mt-auto border-t border-white/10 bg-black/40 backdrop-blur-md">
       <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-400">
                 
         <div className="flex items-center gap-6">
@@ -21,6 +21,14 @@ export default function Footer() {
             Terms of Service
           </Link>
         </div>
+
+       <Link 
+          to="/" 
+          className="hover:text-cyan-400 transition-colors duration-300"
+        >
+          Main Page
+       </Link>
+
 
       </div>
     </footer>
