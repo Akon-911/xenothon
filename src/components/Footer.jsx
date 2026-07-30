@@ -29,6 +29,9 @@ export default function Footer() {
           Main Page
        </Link>
 
+      <p>
+        Song: Raindrops by MBlue & George-Cookse
+      </p>
 
       </div>
     </footer>
