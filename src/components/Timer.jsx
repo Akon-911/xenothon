@@ -45,7 +45,7 @@ export default function CountdownTimer() {
   }, []);
 
   return (
-      <p className="text-base md:text-lg font-bold bg-linear-to-br from-purple-300 via-indigo-500 to-purple-800 drop-shadow-sm drop-shadow-purple-900 bg-clip-text text-transparent"
+      <p className="text-sm md:text-lg font-bold bg-linear-to-br from-purple-300 via-indigo-500 to-purple-800 drop-shadow-sm drop-shadow-purple-900 bg-clip-text text-transparent"
       >
         Time Left: {timeLeft.days} : {timeLeft.hours} : {timeLeft.minutes} : {timeLeft.seconds}
       </p>
