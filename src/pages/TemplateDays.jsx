@@ -1,6 +1,7 @@
 // src/pages/TemplatePage.jsx
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { pageData } from '../components/Daydata';
+import { FaDiscord, FaWpforms } from 'react-icons/fa';
 
 export default function TemplateDays() {
 
@@ -38,6 +39,31 @@ export default function TemplateDays() {
             className="w-full max-w-2xl rounded-xl border border-white/10 shadow-2xl"
           />
         </div>
+        {content.discord && (
+            <div className="w-full flex justify-center mb-10">
+                <a 
+                href={content.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative flex items-center justify-center w-full md:w-auto px-8 py-4 rounded-xl border border-cyan-500/30 bg-cyan-900/20 text-cyan-300 font-bold tracking-widest uppercase transition-all duration-300 hover:bg-cyan-500/40 hover:border-cyan-300 hover:text-white hover:shadow-[0_0_30px_rgba(34,211,238,0.4)] group-hover:-translate-y-1 overflow-hidden"
+                >
+                < FaDiscord /> <p className="pl-2">Link for Submission! [Discord Channel] </p>
+                </a>
+          </div>
+        )}
+        
+        {content.fear && (
+            <div className="w-full flex justify-center mb-10">
+                <a 
+                href={content.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative flex items-center justify-center w-full md:w-auto px-8 py-4 rounded-xl border border-cyan-500/30 bg-cyan-900/20 text-cyan-300 font-bold tracking-widest uppercase transition-all duration-300 hover:bg-cyan-500/40 hover:border-cyan-300 hover:text-white hover:shadow-[0_0_30px_rgba(34,211,238,0.4)] group-hover:-translate-y-1 overflow-hidden"
+                >
+                < FaWpforms /> <p className="pl-2">Link for Submission! [Google Form]</p>
+                </a>
+          </div>
+        )}
 
         {content.fear && (<p
         className="font-bold bg-linear-to-br from-red-800 to-red-300 drop-shadow-sm drop-shadow-purple-900 bg-clip-text text-transparent text-xl md:text-3xl self-center text-center leading-relaxed font-mono"
