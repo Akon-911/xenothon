@@ -1,12 +1,13 @@
 // For the daywise details
 import ImageCard from "./ImageCard";
+import { Link } from "react-router-dom";
 const weekSchedule = [
     {day: "Earth Orientation"},
     {day: "Landing in India"},
     {day: "Glimpse to the World"},
     {day: "Horror Night"},
     {day: "Community Day"},
-    {day: "Chaos Eruption | Xeno ka Punchnama"},
+    {day: "Chaos Eruption | Xeno ka Panchnama"},
     {des:"we gonna do smth"}
 ];
 function Details() {
@@ -41,7 +42,10 @@ function Details() {
                     <h2 className="text-2xl md:text-3xl font-bold bg-linear-to-br from-purple-300 via-indigo-500 to-purple-800 drop-shadow-sm drop-shadow-purple-900 bg-clip-text text-transparent mb-4">
                         {isLastItem ? "Finale: The Judgement":`Day ${index+1}`}
                     </h2>
-                    <ImageCard src={`/${index+2}.webp`} />
+                    <Link
+                        to={`/day${index+1}`}
+                        ><ImageCard src={`/${index+2}.webp`} />
+                    </Link>    
                     {!isLastItem && (<h2 className="text-lg md:text-xl font-bold bg-linear-to-br from-purple-300 via-indigo-500 to-purple-800 drop-shadow-sm drop-shadow-purple-900 bg-clip-text text-transparent mb-4">
                         {item.day}
                     </h2>)}

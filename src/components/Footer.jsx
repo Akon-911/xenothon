@@ -22,13 +22,6 @@ export default function Footer() {
           </Link>
         </div>
 
-       <Link 
-          to="/" 
-          className="hover:text-cyan-400 transition-colors duration-300"
-        >
-          Main Page
-       </Link>
-
       <p>
         Song: Raindrops by MBlue & George-Cookse
       </p>

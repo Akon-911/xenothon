@@ -26,14 +26,12 @@ export default function CountdownTimer() {
       }
 
       // Calculate time units
-      let days = Math.floor(diff / (1000 * 60 * 60 * 24));
       let hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
       let minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
       let seconds = Math.floor((diff % (1000 * 60)) / 1000);
 
       // Pad with leading zeros and update the state
       setTimeLeft({
-        days: days < 10 ? `0${days}` : days,
         hours: hours < 10 ? `0${hours}` : hours,
         minutes: minutes < 10 ? `0${minutes}` : minutes,
         seconds: seconds < 10 ? `0${seconds}` : seconds,
@@ -44,10 +42,17 @@ export default function CountdownTimer() {
     return () => clearInterval(timer);
   }, []);
 
-  return (
+  if (timeLeft.hours !== 0 && timeLeft.minutes !== 0) return (
       <p className="text-sm md:text-lg font-bold bg-linear-to-br from-purple-300 via-indigo-500 to-purple-800 drop-shadow-sm drop-shadow-purple-900 bg-clip-text text-transparent"
       >
-        Time Left: {timeLeft.days} : {timeLeft.hours} : {timeLeft.minutes} : {timeLeft.seconds}
+        Time Left: {timeLeft.hours} : {timeLeft.minutes} : {timeLeft.seconds}
       </p>
+  );
+
+  return (      
+    <p className="text-sm md:text-lg font-bold  drop-shadow-purple-900 text-red-600"
+    >
+      Invasion has begun.
+    </p>
   );
 }
