@@ -4,6 +4,7 @@ import { useState, useEffect, lazy, Suspense } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import PageTransition from './components/PageTransition';
+import ScrollToTop from './components/ScrollToTop';
 
 const Home = lazy(() => import('./pages/Home'));
 const Privacy = lazy(() => import('./pages/Privacy'));
@@ -33,6 +34,8 @@ function App() {
       <div className={`relative z-10 flex flex-col items-center justify-start min-h-dvh w-full transition-opacity duration-1000 ease-in-out pt-28 gap-12 ${isLoaded ? 'opacity-100' : 'opacity-0'}`}>
         
         <Navbar />
+
+        <ScrollToTop />
 
         <div className="grow w-full flex flex-col items-center">
           <Suspense fallback={<div className="text-cyan-400 mt-20 animate-pulse">Loading module...</div>}>

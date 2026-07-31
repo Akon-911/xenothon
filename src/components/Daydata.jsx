@@ -25,7 +25,8 @@ export const pageData = {
         title:"Horror Night",
         image:"5.webp",
         description:"To understand the human emotion of \"fear,\" one must first realize that humans are essentially meat-based vehicles piloted by an ancient, highly paranoid organic computer. Fear is not merely a thought; it is a violent, involuntary system override.",
-        fear:true
+        fear:true,
+        link:""
     },
     "day5": {
         title:"Community Day",
