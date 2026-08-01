@@ -26,7 +26,7 @@ export const pageData = {
         image:"5.webp",
         description:"To understand the human emotion of \"fear,\" one must first realize that humans are essentially meat-based vehicles piloted by an ancient, highly paranoid organic computer. Fear is not merely a thought; it is a violent, involuntary system override.",
         fear:true,
-        link:""
+        link:"https://forms.gle/KPT9FaV8HFn7GTi16"
     },
     "day5": {
         title:"Community Day",
